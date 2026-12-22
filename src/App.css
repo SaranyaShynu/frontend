@@ -8,6 +8,8 @@
   justify-content: space-between;
 
   background-color: #f6f5ef;
+  position: relative;
+  z-index: 1000;
 }
 
 .logo {
@@ -411,7 +413,7 @@
     display: none;
 
     position: absolute;
-    top: 70px;
+    top: 100%;
     left: 0;
 
     width: 100%;
@@ -422,6 +424,9 @@
     flex-direction: column;
     align-items: stretch;
     gap: 20px;
+
+    z-index: 1001;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
   }
 
   .nav-links.active {
