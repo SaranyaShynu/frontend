@@ -1,0 +1,656 @@
+
+.navbar {
+  height: 82px;
+  padding: 0 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #f6f5ef;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #263f32;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #263f32;
+  font-size: 13px;
+}
+
+.nav-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 18px;
+  background-color: #263f32;
+  color: white !important;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #263f32;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+  height: 650px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  background-image: url(
+    "https://munnartourism.co.in/images/places-to-visit/headers/one-day-munnar-top-places-to-visit-header-munnar-tourism.jpg.jpg"
+  );
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+}
+
+/* Dark overlay */
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    rgba(16, 31, 24, 0.75),
+    rgba(16, 31, 24, 0.20)
+  );
+}
+
+/* Hero content */
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+
+  margin-left: 12%;
+  max-width: 550px;
+}
+
+/* Location */
+
+.hero-location {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Main heading */
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 75px;
+  line-height: 1.1;
+  font-weight: 500;
+
+  margin-bottom: 25px;
+}
+
+.hero h1 em {
+  color: #d6bd93;
+}
+
+/* Description */
+
+.hero-description {
+  font-size: 15px;
+  line-height: 1.8;
+
+  max-width: 390px;
+
+  color: #eeeeee;
+  margin-bottom: 30px;
+}
+
+/* Explore button */
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 16px 20px;
+
+  background-color: #f6f5ef;
+  color: #263f32;
+
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #d6bd93;
+}
+
+/* About Section */
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 100px 12%;
+  background-color: #f8f7f2;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.section-label {
+  color: #8a9b75;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 25px;
+}
+
+.about h2 em {
+  color: #a18b64;
+}
+
+.about-description {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+  max-width: 480px;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Highlights Section */
+
+.highlights {
+  padding: 100px 12%;
+  background-color: #ffffff;
+}
+
+.highlights-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.highlights-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 15px;
+}
+
+.highlights-heading > p:last-child {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.highlight-card {
+  background-color: #f8f7f2;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+}
+
+.highlight-image {
+  height: 250px;
+  position: relative;
+}
+
+.highlight-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.highlight-image span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: white;
+  color: #263f32;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.highlight-info {
+  padding: 25px 20px;
+}
+
+.highlight-info h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 12px;
+}
+
+.highlight-info p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #777;
+}
+
+/* Responsive Highlights */
+
+@media (max-width: 900px) {
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+}
+
+@media (max-width: 600px) {
+  .highlights {
+    padding: 70px 8%;
+  }
+
+  .highlights-heading h2 {
+    font-size: 32px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-image {
+    height: 230px;
+  }
+}
+
+.travel-tips {
+  padding: 100px 12%;
+  background-color: #f1f2eb;
+}
+
+.tips-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tips-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 15px;
+}
+
+.tips-heading > p:last-child {
+  color: #777;
+  font-size: 14px;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.tip-card {
+  padding: 35px 25px;
+  background-color: #ffffff;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-6px);
+}
+
+.tip-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8eee5;
+  color: #496b50;
+  border-radius: 50%;
+}
+
+.tip-card h3 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 12px;
+}
+
+.tip-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    height: 70px;
+    padding: 0 6%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+
+    position: absolute;
+    top: 70px;
+    left: 0;
+
+    width: 100%;
+    padding: 20px;
+
+    background-color: #f6f5ef;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-button {
+    justify-content: space-between;
+  }
+   .about {
+    flex-direction: column;
+    padding: 70px 8%;
+    gap: 35px;
+  }
+
+  .about h2 {
+    font-size: 36px;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+}
+
+/* Travel Tips Section */
+
+.travel-tips {
+  padding: 100px 12%;
+  background-color: #f1f2eb;
+}
+
+.tips-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tips-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 15px;
+}
+
+.tips-heading > p:last-child {
+  color: #777;
+  font-size: 14px;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.tip-card {
+  padding: 35px 25px;
+  background-color: #ffffff;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-6px);
+}
+
+.tip-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8eee5;
+  color: #496b50;
+  border-radius: 50%;
+}
+
+.tip-card h3 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #263f32;
+  margin-bottom: 12px;
+}
+
+.tip-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Responsive Travel Tips */
+
+@media (max-width: 900px) {
+  .tips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .travel-tips {
+    padding: 70px 8%;
+  }
+
+  .tips-heading h2 {
+    font-size: 32px;
+  }
+
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer Section */
+
+.footer {
+  background-color: #20382c;
+  color: #ffffff;
+  padding: 70px 12% 25px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 50px;
+}
+
+.footer-brand h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.footer-brand h2 span {
+  color: #d6bd93;
+}
+
+.footer-brand p {
+  max-width: 270px;
+  color: #c2cec5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-links,
+.footer-location {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-location p {
+  color: #c2cec5;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-links a:hover,
+.back-to-top:hover {
+  color: #d6bd93;
+}
+
+.footer-location p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: #c2cec5;
+  font-size: 12px;
+}
+
+.back-to-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+/* Responsive Footer */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 8% 25px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+}
